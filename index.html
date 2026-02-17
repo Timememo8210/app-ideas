@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; background: #1a1a2e; color: #eee; padding: 40px; max-width: 1200px; margin: 0 auto; }
+h1 { text-align: center; font-size: 28px; margin-bottom: 5px; }
+.subtitle { text-align: center; color: #888; font-size: 14px; margin-bottom: 10px; }
+.section-title { color: #64ffda; font-size: 20px; margin: 35px 0 15px; border-bottom: 1px solid #2a2a4a; padding-bottom: 8px; }
+table { width: 100%; border-collapse: collapse; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.4); margin-bottom: 30px; }
+th { background: #16213e; padding: 12px 10px; font-size: 12px; text-align: left; color: #a8b2d1; text-transform: uppercase; letter-spacing: 0.5px; }
+td { padding: 12px 10px; font-size: 13px; border-bottom: 1px solid #2a2a4a; vertical-align: top; }
+tr:nth-child(odd) td { background: #0f1630; }
+tr:nth-child(even) td { background: #162040; }
+.app-name { font-weight: 700; font-size: 14px; color: #64ffda; }
+.app-desc { color: #aaa; font-size: 11px; margin-top: 3px; line-height: 1.4; }
+.tag { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 10px; font-weight: 600; margin-bottom: 3px; }
+.tag-green { background: rgba(100,255,218,0.15); color: #64ffda; }
+.tag-yellow { background: rgba(255,209,102,0.15); color: #ffd166; }
+.tag-red { background: rgba(255,107,107,0.15); color: #ff6b6b; }
+.stars { color: #ffd166; font-size: 14px; letter-spacing: 1px; }
+.rank { font-size: 18px; font-weight: 800; text-align: center; }
+.rank-top { color: #64ffda; }
+.rank-mid { color: #ffd166; }
+.rank-low { color: #4a6fa5; }
+.pros { color: #64ffda; font-size: 11px; line-height: 1.5; }
+.cons { color: #ff6b6b; font-size: 11px; line-height: 1.5; }
+.comp { color: #888; font-size: 11px; }
+.recommend { background: linear-gradient(135deg, #0f1630, #1a2a55); border: 1px solid #64ffda33; border-radius: 12px; padding: 20px; margin-top: 25px; }
+.recommend h2 { color: #64ffda; margin: 0 0 12px 0; font-size: 18px; }
+.recommend p { color: #ccc; line-height: 1.7; font-size: 14px; margin: 5px 0; }
+.badge { display: inline-block; background: #64ffda; color: #0f1630; padding: 2px 8px; border-radius: 4px; font-size: 10px; font-weight: 700; margin-left: 4px; }
+.badge-user { background: #ffd166; color: #0f1630; }
+.badge-new { background: #bb86fc; color: #0f1630; }
+.badge-warn { background: #ff6b6b; color: #fff; }
+.footer { text-align: center; color: #555; font-size: 12px; margin-top: 30px; }
+.warn-box { background: rgba(255,107,107,0.1); border: 1px solid #ff6b6b44; border-radius: 8px; padding: 12px 16px; margin: 15px 0; font-size: 13px; color: #ff9999; }
+</style></head><body>
+
+<h1>📱 iOS App 创意可行性报告</h1>
+<div class="subtitle">Sky ☁️ for 晓波 · 2026-02-17 · 共11个创意</div>
+
+<!-- ===== BATCH 1 ===== -->
+<div class="section-title">📋 第一批创意（5个）</div>
+<table>
+<tr>
+  <th style="width:35px">#</th>
+  <th style="width:165px">创意</th>
+  <th style="width:150px">竞品</th>
+  <th style="width:150px">优点</th>
+  <th style="width:150px">风险</th>
+  <th style="width:55px">难度</th>
+  <th style="width:50px">推荐</th>
+</tr>
+<tr>
+  <td class="rank rank-top">1</td>
+  <td><div class="app-name">🎮 ScreenQuest</div><div class="app-desc">孩子做家务/作业赚屏幕时间，联动iOS Screen Time</div></td>
+  <td><span class="tag tag-green">无直接竞品</span><br><span class="comp">Greenlight管钱；Bark纯限制</span></td>
+  <td class="pros">✦ 超级痛点<br>✦ MVP 3-4周<br>✦ 病毒传播强<br>✦ 自家可验证</td>
+  <td class="cons">✧ API权限严格<br>✧ 教育争议<br>✧ 作弊风险</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-top">⭐⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-mid">2</td>
+  <td><div class="app-name">🥦 FreshLens</div><div class="app-desc">AI扫描冰箱食材，追踪保质期，推荐菜谱减少浪费</div></td>
+  <td><span class="tag tag-green">差异化明显</span><br><span class="comp">Food Expiry/NoWaste需手动输入</span></td>
+  <td class="pros">✦ 年浪费$1500<br>✦ AI技术成熟<br>✦ 订阅模式清晰</td>
+  <td class="cons">✧ 散装识别难<br>✧ 习惯养成难<br>✧ 冷启动量大</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-mid">⭐⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-mid">3</td>
+  <td><div class="app-name">📸 GrowSnap</div><div class="app-desc">儿童成长对比相机，AI对齐照片生成时光动画</div></td>
+  <td><span class="tag tag-green">垂直无竞品</span><br><span class="comp">Tinybeans无AI对齐动画</span></td>
+  <td class="pros">✦ 情感价值极高<br>✦ 天然社交传播<br>✦ 长期留存</td>
+  <td class="cons">✧ 频率低（月度）<br>✧ 需数月见效<br>✧ COPPA合规</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-mid">⭐⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-low">4</td>
+  <td><div class="app-name">🅿️ ParkBuddy</div><div class="app-desc">停车位记忆+众包空位共享+AR找车</div></td>
+  <td><span class="tag tag-yellow">间接竞品</span><br><span class="comp">SpotHero只做付费车位</span></td>
+  <td class="pros">✦ 高频刚需<br>✦ 网络效应<br>✦ 变现路径多</td>
+  <td class="cons">✧ 冷启动严重<br>✧ 室内GPS差<br>✧ 巨头威胁</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-low">⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-low">5</td>
+  <td><div class="app-name">🚶 WalkMate</div><div class="app-desc">邻里散步搭伴配对</div></td>
+  <td><span class="tag tag-yellow">无直接竞品</span><br><span class="comp">Strava重记录不配对</span></td>
+  <td class="pros">✦ 社区价值高<br>✦ 低技术门槛</td>
+  <td class="cons">✧ 冷启动极难<br>✧ 安全隐患<br>✧ 找伙伴后弃用</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-low">⭐⭐⭐</td>
+</tr>
+</table>
+
+<!-- ===== USER IDEA ===== -->
+<div class="section-title">💡 晓波的创意</div>
+<table>
+<tr>
+  <th style="width:35px">#</th>
+  <th style="width:165px">创意</th>
+  <th style="width:150px">竞品</th>
+  <th style="width:150px">优点</th>
+  <th style="width:150px">风险</th>
+  <th style="width:55px">难度</th>
+  <th style="width:50px">推荐</th>
+</tr>
+<tr>
+  <td class="rank rank-mid">6</td>
+  <td><div class="app-name">🌍 TravelSnap <span class="badge badge-user">晓波</span></div><div class="app-desc">世界地图旅行足迹，标记国家/城市，上传照片，按时间筛选，一键导出朋友圈分享图</div></td>
+  <td><span class="tag tag-red">竞品密集</span><br><span class="comp">Skratch(4.8★)、Countries Been、Visited Cities、FindPenguins</span><br><span class="tag tag-red" style="margin-top:4px">⚠️ iOS 26内置</span></td>
+  <td class="pros">✦ 需求真实<br>✦ 朋友圈分享图独特<br>✦ 中文市场差异化<br>✦ 情感成就感</td>
+  <td class="cons">✧ <b>iOS 26 Maps内置Visited Places</b><br>✧ 竞品多且成熟<br>✧ 使用频率低<br>✧ 地图API成本</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-mid">⭐⭐⭐</td>
+</tr>
+</table>
+<div class="warn-box">
+⚠️ <b>重要提醒：</b>Apple iOS 26 Maps将内置"Visited Places"功能（自动记录去过的地方）。如果做这个方向，<b>差异化必须聚焦于"朋友圈/微信分享图"和"中文社交生态"</b>，或者考虑做成<b>微信小程序</b>避免与Apple直接竞争。
+</div>
+
+<!-- ===== BATCH 2 ===== -->
+<div class="section-title">🆕 第二批创意（5个）</div>
+<table>
+<tr>
+  <th style="width:35px">#</th>
+  <th style="width:165px">创意</th>
+  <th style="width:150px">竞品</th>
+  <th style="width:150px">优点</th>
+  <th style="width:150px">风险</th>
+  <th style="width:55px">难度</th>
+  <th style="width:50px">推荐</th>
+</tr>
+<tr>
+  <td class="rank rank-mid">7</td>
+  <td><div class="app-name">😊 MoodMetrics <span class="badge badge-new">NEW</span></div><div class="app-desc">情绪健康追踪，数据驱动心理健康报告，科学调节建议</div></td>
+  <td><span class="tag tag-yellow">间接竞品</span><br><span class="comp">Daylio(情绪记录)、Headspace/Calm(冥想)</span></td>
+  <td class="pros">✦ 社会需求强<br>✦ MVP成本极低<br>✦ 数据驱动<br>✦ 隐私友好</td>
+  <td class="cons">✧ 用户坚持难<br>✧ 需专业背景<br>✧ 法律风险</td>
+  <td><div class="stars">★★</div></td>
+  <td class="rank rank-mid">⭐⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-mid">8</td>
+  <td><div class="app-name">🧾 SplitSmart <span class="badge badge-new">NEW</span></div><div class="app-desc">拍照识别收据自动分账，多种分摊方式+支付提醒</div></td>
+  <td><span class="tag tag-yellow">竞品存在</span><br><span class="comp">Splitwise(海外)、分账大师、AA收款</span></td>
+  <td class="pros">✦ 高频需求<br>✦ 即时价值<br>✦ 网络效应<br>✦ OCR差异化</td>
+  <td class="cons">✧ 支付集成复杂<br>✧ 习惯教育<br>✧ 盈利模式不明</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-mid">⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-low">9</td>
+  <td><div class="app-name">🌱 PlantBuddy <span class="badge badge-new">NEW</span></div><div class="app-desc">AI诊断室内植物健康，养护提醒，成长档案</div></td>
+  <td><span class="tag tag-yellow">竞品较多</span><br><span class="comp">PlantIn、PictureThis、Gardenize</span></td>
+  <td class="pros">✦ 园艺热潮<br>✦ AI技术成熟<br>✦ 用户粘性高<br>✦ 数据积累</td>
+  <td class="cons">✧ 诊断准确性<br>✧ 季节性波动<br>✧ 内容维护成本</td>
+  <td><div class="stars">★★★★</div></td>
+  <td class="rank rank-low">⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-low">10</td>
+  <td><div class="app-name">🏘️ NeighborAid <span class="badge badge-new">NEW</span></div><div class="app-desc">社区互助平台，借工具、代收快递、技能交换</div></td>
+  <td><span class="tag tag-yellow">间接竞品</span><br><span class="comp">Nextdoor(社交)、Ring(安全)</span></td>
+  <td class="pros">✦ 痛点真实<br>✦ 低门槛参与<br>✦ 双向价值</td>
+  <td class="cons">✧ 安全隐私风险<br>✧ 冷启动<br>✧ 责任纠纷</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-low">⭐⭐⭐</td>
+</tr>
+<tr>
+  <td class="rank rank-low">11</td>
+  <td><div class="app-name">♻️ EcoSwap <span class="badge badge-new">NEW</span></div><div class="app-desc">本地二手物品交换+碳足迹追踪</div></td>
+  <td><span class="tag tag-red">强竞品</span><br><span class="comp">闲鱼、转转、FB Marketplace</span></td>
+  <td class="pros">✦ 环保趋势<br>✦ 本地化优势<br>✦ 社区属性</td>
+  <td class="cons">✧ 质量参差<br>✧ 价值评估难<br>✧ 用户规模要求</td>
+  <td><div class="stars">★★★</div></td>
+  <td class="rank rank-low">⭐⭐⭐</td>
+</tr>
+</table>
+
+<!-- ===== RECOMMENDATION ===== -->
+<div class="recommend">
+  <h2>🏆 Sky的总体建议</h2>
+  <p><strong>🥇 ScreenQuest</strong> <span class="badge">BEST PICK</span> — 痛点最强，MVP最快，Amy和Simon直接验证</p>
+  <p><strong>🥈 MoodMetrics</strong> <span class="badge badge-new">NEW</span> — MVP成本极低，验证周期短，心理健康大趋势</p>
+  <p><strong>🥉 GrowSnap</strong> — 情感驱动+病毒传播，独立开发者长线项目</p>
+  <p><strong>💡 TravelSnap</strong> <span class="badge badge-user">晓波</span> — 创意好但需警惕iOS 26内置竞争，建议考虑<b>微信小程序</b>路线</p>
+  <p style="margin-top:15px;color:#888;font-size:12px">11个创意中，<b>ScreenQuest + MoodMetrics</b> 最适合快速启动。前者痛点强，后者成本低。两者可并行验证。</p>
+</div>
+
+<div class="footer">Sky ☁️ · iOS App 创意可行性分析 · 11个创意 · 2026-02-17</div>
+
+</body></html>
